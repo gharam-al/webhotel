@@ -1,0 +1,349 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Website</title>
+    <!-- <link rel="stylesheet" href="./styles/home-style.css"> -->
+    <link rel="stylesheet" href="./styles/resturant-style.css">
+    <link rel="stylesheet" href="./styles/header-style.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <script src="restaurant.js" defer></script>
+</head>
+<body>
+   
+    <header>
+        <div class="navbar">
+            <a class="logo" href="index.html">Pullman</a>
+            <nav>
+                <ul>
+                    <li><a href="rooms.html">Rooms</a></li> <!-- رابط لصفحة الغرف -->
+                    <li><a href="events.html">Events</a></li> <!-- رابط لصفحة الفعاليات -->
+                    <li><a href="restaurant-reservation.html">Dining & Drinks</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <div class="search">
+                    <i class="fi fi-rr-search"></i>
+                    <input class="custom-input" type="text" placeholder="search..." />
+                </div>
+                <a class="no-decorations" href="login.html">
+                    <i class="fi fi-rr-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="room-container">
+        <div class="content">
+
+            <!-- رأس الصفحة -->
+            <div class="head-wrapper">
+                <div class="head-background"></div>
+    
+                <div class="head">
+                    <h1>
+                        The Restaurant
+                    </h1>
+                    <p>A wide range of international dishes and distinctive recipes</p>
+                </div>
+            </div>
+
+            <div class="restaurant-reservation-wrapper">
+                <div class="info">
+                    <div>
+                        <h4>Full Name</h4>
+                        <input type="text" placeholder="your name..." />
+                    </div>
+                    <div>
+                        <h4>When you want your meal?</h4>
+                        <input type="date"  />
+                    </div>
+                    <div>
+                        <h4>How many person?</h4>
+                        <input type="number" min="1" />
+                    </div>
+                    <div>
+                        <h4>What is your room?</h4>
+                        <select>
+                            <option value="101">single 101</option>
+                            <option value="101">single 102</option>
+                            <option value="101">single 103</option>
+                            <option value="101">single 104</option>
+                            <option value="101">single 105</option>
+                            <option value="101">single 106</option>
+                            <option value="101">single 107</option>
+                            <option value="101">single 108</option>
+                            <option value="101">single 109</option>
+                            <option value="101">single 110</option>
+                            <option value="101">double 111</option>
+                            <option value="101">double 112</option>
+                            <option value="101">double 113</option>
+                            <option value="101">double 114</option>
+                            <option value="101">double 115</option>
+                            <option value="101">suite 116</option>
+                            <option value="101">suite 117</option>
+                            <option value="101">suite 118</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="menu-wrapper">
+
+
+                    <div class="menu">
+                        <div class="c">
+                            <h1>THE MENU</h1>
+                        </div>
+                        <div class="main-meals">
+                            <h2>Starters</h2>
+                            <div class="meals-wrapper">
+                                <div class="meal">
+                                    <h3>
+                                        Tomato Basil Soup
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Tomato Basil Soup.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                                <div class="meal">
+                                    <h3>
+                                        Caesar Salad
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Caesar Salad.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                                <div class="meal">
+                                    <h3>
+                                        Bruschetta
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Bruschetta.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="main-meals">
+                            <h2>Main Meals</h2>
+                            <div class="meals-wrapper">
+                                <div class="meal">
+                                    <h3>
+                                        Grilled Ribeye Steak
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Grilled Ribeye Steak.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                                <div class="meal">
+                                    <h3>
+                                        Pan-Seared Salmon
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Pan-Seared Salmon.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                                <div class="meal">
+                                    <h3>
+                                        Vegetarian Risotto
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Vegetarian Risotto.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                                <div class="meal">
+                                    <h3>
+                                        Chicken Alfredo Pasta
+                                    </h3>
+                                    <div class="meal-image">
+                                        <img src="./images/Chicken Alfredo Pasta.jpg" alt="">
+                                    </div>
+                                    <div class="add-wrapper">
+                                        <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                        <span class="meal-value">0</span>
+                                        <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="side-meals">
+                            <h2>Burgers & Sandwiches</h2>
+                            <div class="meal">
+                                <h3>
+                                    Classic Cheeseburger
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Classic Cheeseburger.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                            <div class="meal">
+                                <h3>
+                                    Grilled Veggie Wrap
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Grilled Veggie Wrap.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                            <div class="meal">
+                                <h3>
+                                    Club Sandwich
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Club Sandwich.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="side-meals">
+                            <h2>Desserts</h2>
+                            <div class="meal">
+                                <h3>
+                                    Chocolate Lava Cake
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Chocolate Lava Cake.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                            <div class="meal">
+                                <h3>
+                                    Cheesecake
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Cheesecake.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                            <div class="meal">
+                                <h3>
+                                    Fruit Tart
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Fruit Tart.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="side-meals">
+                            <h2>Beverages</h2>
+                            <div class="meal">
+                                <h3>
+                                    Soft Drinks
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Soft Drinks.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                            <div class="meal">
+                                <h3>
+                                    Freshly Brewed Coffee
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Freshly Brewed Coffee.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                            <div class="meal">
+                                <h3>
+                                    Juices
+                                </h3>
+                                <div class="meal-image">
+                                    <img src="./images/Juices.jpg" alt="">
+                                </div>
+                                <div class="add-wrapper">
+                                    <button class="add"><i class="fi fi-rr-plus c"></i></button>
+                                    <span class="meal-value">0</span>
+                                    <button class="minus"><i class="fi fi-rr-minus-small c"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checkout c">
+                        <button class="btn">CHECK OUT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+</body>
+<script src="./script.js"></script>
+</html>

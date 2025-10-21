@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Room - Pullman Hotel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./styles/rooms-style.css">
+    <link rel="stylesheet" href="./styles/public-styles.css">
+    <link rel="stylesheet" href="./styles/header-style.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+</head>
+<body>
+
+    
+
+    <header>
+        <div class="navbar">
+            <a class="logo" href="index.html">Pullman</a>
+            <nav>
+                <ul>
+                    <li><a href="rooms.html">Rooms</a></li> <!-- رابط لصفحة الغرف -->
+                    <li><a href="events.html">Events</a></li> <!-- رابط لصفحة الفعاليات -->
+                    <li><a href="restaurant-reservation.html">Dining & Drinks</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <div class="search">
+                    <i class="fi fi-rr-search"></i>
+                    <input class="custom-input" type="text" placeholder="search..." />
+                </div>
+                <a class="no-decorations" href="login.html">
+                    <i class="fi fi-rr-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+<div class="room-container">
+    <!-- صور الغرفة المزدوجة -->
+    <div class="room-images">
+        <img src="images/double-room1.jpg" alt="Double Room Image 1">
+        <img src="images/double-room2.jpg" alt="Double Room Image 2">
+        <img src="images/double-room3.jpg" alt="Double Room Image 3">
+    </div>
+
+    <!-- تفاصيل الغرفة -->
+    <div class="room-details">
+        <div class="details">
+            <h2>Double Room</h2>
+            <p>Enjoy extra space and comfort with our luxurious double room, perfect for two guests.</p>
+        </div>
+
+        <!-- الأسعار -->
+        <div>
+            <h1>Pricing</h1>
+            <div class="pricing">
+                <div class="date-and-price">
+                    <div class="date">
+                        <div class="time">
+                            <div>
+                                <span>When will you arrive?</span>
+                                <div>
+                                    <i class="fi fi-rr-plane-arrival"></i>
+                                    <input type="date" class="date-input" />
+                                </div>
+                            </div>
+                            <div>
+                                <span>When will you leave?</span>
+                                <div>
+                                    <i class="fi fi-rr-plane-departure"></i>
+                                    <input type="date" class="date-input" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="people-class">
+                            <span>How many people?</span>
+                            <input type="range" min="1" value="1" max="30"  class="people"/>
+                            <span class="people-count"><i class="fi fi-rr-person-simple"></i>  <span>1 person</span></span>
+                        </div>           
+                        <div>
+                            <h3 class="price">Total price: 0$ per day</h3>
+                        </div>
+                    </div>
+                </div> 
+                <div class="price-box">
+                    <label for="room1" class="room-over">
+                        <input type="radio" class="room" name="room" data-price="800" data-type="Suite" id="room1">
+                        <div class="room-over-details">
+                            <h3>Suite</h3>
+                            <img src="/images/suite-room.jpg" alt="">
+                        </div>
+                    </label>
+                    <label for="room2" class="room-over">
+                        <input type="radio" class="room" data-price="500" name="room" data-type="Double Room" checked id="room2">
+                        <div class="room-over-details">
+                            <h3>Double Room</h3>
+                            <img src="/images/double-room1.jpg" alt="">
+                        </div>
+                    </label>
+        
+                    <label for="room3" class="room-over">
+                        <input type="radio" class="room" data-price="200" name="room" data-type="Single Room" id="room3">
+                        <div class="room-over-details">
+                            <h3>Single Room</h3>
+                            <img src="/images/single-room.jpg" alt="">
+                        </div>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="services">
+            <h1>services</h1>
+            <ul>
+                <li>
+                    <div class="service">
+                        Resturant Service
+                        <i class="fi fi-rr-add c"></i>
+                    </div>
+                    <div class="service-content resturant-service">
+                        <p>
+                            Our hotel restaurant offers a delightful dining experience with a variety of services to cater to all tastes and occasions. Guests can enjoy a carefully curated menu featuring both local and international cuisine, prepared by skilled chefs using fresh ingredients. We provide all-day dining with breakfast, lunch, and dinner options, as well as room service for those who prefer to dine in the comfort of their rooms. The restaurant also offers special dining experiences, including buffet-style meals, à la carte options, and seasonal menus, all in an elegant, welcoming atmosphere perfect for relaxation or celebration.
+                        </p>
+                        <a href="restaurant-reservation.html" class="btn">
+                            Reserve Now!
+                        </a>
+                    </div>
+                </li>
+                <li>
+                    <div class="service">
+                        Massage Service
+                        <i class="fi fi-rr-add c"></i>
+                    </div>
+                    <div class="service-content massage-service">
+                        <p>
+                            Our hotel offers a range of rejuvenating massage services designed to help guests unwind and revitalize. Skilled therapists provide a selection of treatments, from relaxing Swedish massages to deep tissue and therapeutic options, all tailored to individual needs. Massages are offered in tranquil, private treatment rooms with calming ambiance, perfect for achieving complete relaxation. For added convenience, in-room massage services are available, allowing guests to enjoy a spa-like experience in the comfort of their own rooms.
+                        </p>
+                        <a href="events.html" class="btn">
+                            Reserve Now!
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+
+                <!-- المميزات -->
+                <div class="features">
+                    <h1>Room Features</h1>
+                    <ul>
+                        <li><i class="fi fi-rr-wifi"></i> Free Wi-Fi</li>
+                        <li><i class="fi fi-rr-utensils"></i> Complimentary Breakfast for Two</li>
+                        <li><i class="fi fi-rr-screen"></i> Flat-screen TV with Satellite Channels</li>
+                        <li><i class="fi fi-rr-time-twenty-four"></i> Room Service</li>
+                        <li><i class="fi fi-rr-mug-hot"></i> Mini-bar and Coffee Machine</li>
+                        <li><i class="fi fi-rr-broom"></i> Daily Housekeeping</li>
+                    </ul>
+                </div>
+
+        <!-- كود الخصم -->
+        <div class="discount-code">
+            <h3>Enter Discount Code</h3>
+            <input type="text" placeholder="Enter code here">
+        </div>
+
+        <!-- زر الحجز -->
+        <div class="booking-button">
+            <a >Book Now</a>
+        </div>
+
+        <!-- خيارات الدفع -->
+        <div class="payment-options">
+            <img src="images/apple-pay-logo.svg" alt="Apple Pay">
+            <img src="images/Mada_Logo.svg" alt="Mada">
+            <img src="images/visa-logo.jpg" alt="Visa">
+        </div>
+    </div>
+</div>
+
+<script>
+    function selectPrice(button) {
+        document.querySelectorAll('.price-box button').forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+    }
+</script>
+<script src="./script.js"></script>
+<script src="./rooms.js"></script>
+</body>
+</html>

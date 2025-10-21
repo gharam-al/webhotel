@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Website</title>
+    <!-- <link rel="stylesheet" href="./styles/home-style.css"> -->
+    <link rel="stylesheet" href="./styles/events-style.css">
+    <link rel="stylesheet" href="./styles/header-style.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <script src="restaurant.js" defer></script>
+</head>
+<body>
+   
+    <header>
+        <div class="navbar">
+            <a class="logo" href="index.html">Pullman</a>
+            <nav>
+                <ul>
+                    <li><a href="rooms.html">Rooms</a></li> <!-- رابط لصفحة الغرف -->
+                    <li><a href="events.html">Events</a></li> <!-- رابط لصفحة الفعاليات -->
+                    <li><a href="restaurant-reservation.html">Dining & Drinks</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <div class="search">
+                    <i class="fi fi-rr-search"></i>
+                    <input class="custom-input" type="text" placeholder="search..." />
+                </div>
+                <a class="no-decorations" href="login.html">
+                    <i class="fi fi-rr-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="room-container">
+        <div class="content">
+            <div class="info">
+                <div>
+                    <h4>Full Name</h4>
+                    <input type="text" placeholder="your name..." />
+                </div>
+                <div>
+                    <h4>When you want your service?</h4>
+                    <input type="date"  />
+                </div>
+                <div>
+                    <h4>How many person?</h4>
+                    <input type="number" min="1" />
+                </div>
+                <div>
+                    <h4>What is your room?</h4>
+                    <select>
+                        <option value="101">single 101</option>
+                        <option value="102">single 102</option>
+                        <option value="103">single 103</option>
+                        <option value="104">single 104</option>
+                        <option value="105">single 105</option>
+                        <option value="106">single 106</option>
+                        <option value="107">single 107</option>
+                        <option value="108">single 108</option>
+                        <option value="109">single 109</option>
+                        <option value="110">single 110</option>
+                        <option value="111">double 111</option>
+                        <option value="112">double 112</option>
+                        <option value="113">double 113</option>
+                        <option value="114">double 114</option>
+                        <option value="115">double 115</option>
+                        <option value="116">suite 116</option>
+                        <option value="117">suite 117</option>
+                        <option value="118">suite 118</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="heading c">
+                <h1>THE MASSAGE</h1>
+            </div>
+
+            <div class="massage-service-wrapper">
+                <label for="service1" class="massage-over">
+                    <input type="radio" class="room" name="room" data-price="800" data-type="Suite" id="service1">
+                    <div class="massage-over-details">
+                        <div>
+                            <h3>Swedish Massage</h3>
+                            <p>Gentle, full-body relaxation massage using smooth, gliding strokes.</p>
+                        </div>
+                        <img src="images/Swedish Massage.jpg" alt="">
+                    </div>
+                </label>
+                <label for="service2" class="massage-over">
+                    <input type="radio" class="room" name="room" data-price="800" data-type="Suite" id="service2">
+                    <div class="massage-over-details">
+                        <div>
+                            <h3>Deep Tissue Massage</h3>
+                            <p>Focused, therapeutic massage for relieving tension in deeper muscle layers.</p>
+                        </div>
+                        <img src="images/Deep Tissue Massage.jpg" alt="">
+                    </div>
+                </label>
+                <label for="service3" class="massage-over">
+                    <input type="radio" class="room" name="room" data-price="800" data-type="Suite" id="service3">
+                    <div class="massage-over-details">
+                        <div>
+                            <h3>Head and Scalp Massage</h3>
+                            <p>Light, calming massage for relaxation and stress relief.</p>
+                        </div>
+                        <img src="images/Head and Scalp Massage.jpg" alt="">
+                    </div>
+                </label>
+                <label for="service4" class="massage-over">
+                    <input type="radio" class="room" name="room" data-price="800" data-type="Suite" id="service4">
+                    <div class="massage-over-details">
+                        <div>
+                            <h3>Hot Stone Massage</h3>
+                            <p>Relaxing massage with heated stones to soothe and warm the muscles.</p>
+                        </div>
+                        <img src="images/Hot Stone Massage.jpg" alt="">
+                    </div>
+                </label>
+            </div>
+
+            <div class="heading c">
+                <h1>THE GYM</h1>
+            </div>
+
+            <div class="percentage">
+                <div class="bar">
+                    <div>30%</div>
+                </div>
+            </div>
+
+            <div class="gym-service-wrapper">
+                <div class="article">
+                    <p>Our hotel gym offers a modern, fully equipped fitness center to help guests stay active and maintain their routines while traveling. The facility includes a variety of cardio machines, such as treadmills, stationary bikes, and ellipticals, along with strength training equipment, free weights, and resistance machines to accommodate all fitness levels. Personal training services are available upon request for tailored workout sessions, and we also offer group classes like yoga and Pilates at scheduled times. The gym is open 24/7 for guests' convenience, with fresh towels, water stations, and a relaxed atmosphere to make every workout enjoyable.</p>
+                    <img src="./images/gym.jpg" alt="">
+                </div>
+                <div class="article">
+                    <p>Our hotel gym offers a range of exciting sports activities designed to keep guests engaged and active. For those who enjoy high-energy workouts, we offer group classes in activities like kickboxing, Zumba, and HIIT (High-Intensity Interval Training), led by experienced instructors. Guests looking for a more mindful workout can join yoga and Pilates sessions that focus on flexibility, balance, and core strength.</p>
+                    <img src="./images/gym2.jpg" alt="">
+                </div>
+                <div class="article">
+                    <p>For a team-oriented experience, our facility provides access to indoor courts for sports like basketball and badminton (if space permits), and guests can participate in organized fitness challenges or friendly games arranged by the hotel. Personal training for sports-specific training is also available, allowing guests to focus on skills and conditioning related to their favorite sports.</p>
+                    <img src="./images/gym3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+<script src="./script.js"></script>
+</html>

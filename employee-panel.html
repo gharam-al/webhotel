@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Double Room - Pullman Hotel</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="./styles/public-styles.css">
+    <link rel="stylesheet" href="./styles/header-style.css">
+    <link rel="stylesheet" href="./styles/empolyee-style.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <script src="reservation.js" defer></script>
+</head>
+<body>
+
+    <div class="reservation-manager-wrapper">
+        <div class="reservation-manager swing-in-top-fwd">
+            <div class="empty-reservation">
+                <div class="name-and-count">
+                    <div class="reserver-name">
+                        <h4>Name:</h4>
+                        <label for="name">
+                            <i class="fi fi-rr-id-card-clip-alt"></i>
+                            <input autocomplete="off" id="name" class="normal-input" type="text" placeholder="Full name..." />
+                        </label>
+                    </div>
+                    <div class="reserver-name">
+                        <h4>Count:</h4>
+                        <label for="count">
+                            <i class="fi fi-rr-users"></i>
+                            <input id="count" class="normal-input" type="number" placeholder="type..." />
+                        </label>
+                    </div>            
+                    <div class="reserver-name">
+                        <h4>Days:</h4>
+                        <label for="days">
+                            <i class="fi fi-rr-daily-calendar"></i>
+                            <input id="days" min="1" value="1" class="normal-input" type="number" placeholder="type..." />
+                        </label>
+                    </div>            
+                </div>
+                <div class="empty-action">
+                    <button class="btn confirm">confirm</button>
+                    <button class="btn delete">delete</button>
+                    <button class="btn cancel">cancel</button>
+                </div>
+            </div>
+            <div class="active-reservation">
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- رأس الصفحة -->
+    <header>
+        <div class="navbar">
+            <a class="logo" href="index.html">Pullman</a>
+            <nav>
+                <ul>
+                    <li><a href="rooms.html">Rooms</a></li> <!-- رابط لصفحة الغرف -->
+                    <li><a href="events.html">Events</a></li> <!-- رابط لصفحة الفعاليات -->
+                    <li><a href="restaurant-reservation.html">Dining & Drinks</a></li>
+                </ul>
+            </nav>
+            <div class="icons">
+                <div class="search">
+                    <i class="fi fi-rr-search"></i>
+                    <input class="custom-input" type="text" placeholder="search..." />
+                </div>
+                <a class="no-decorations" href="login.html">
+                    <i class="fi fi-rr-user"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="room-container">
+        <div class="reservation-wrapper">
+            <div class="reservation-header">
+                <div class="radio-input">
+                  <label>
+                  <input class="select-type" type="radio" id="value-1" checked name="value-radio" value="room_reservation">
+                  <span><i class="fi fi-rr-bed-empty"></i> Rooms</span>
+                  </label>
+                  <label>
+                    <input class="select-type" type="radio" id="value-2" name="value-radio" value="restaurant_reservation">
+                  <span><i class="fi fi-rr-restaurant"></i> Restaurant</span>
+                  </label>
+                  <label>
+                    <input class="select-type" type="radio" id="value-3" name="value-radio" value="massage_reservation">
+                  <span><i class="fi fi-rr-facial-massage"></i> Massage</span>
+                  </label>
+                  <span class="selection"></span>
+                </div>
+            </div>
+
+            <div class="reservation-table">
+                <!-- Loaded by javascript -->
+
+                <div class="row rooms">
+                    <span class="day">Day</span>
+                    <span class="field room">Single 101</span>
+                    <span class="field room">Single 102</span>
+                    <span class="field room">Single 103</span>
+                    <span class="field room">Single 104</span>
+                    <span class="field room">Single 105</span>
+                    <span class="field room">Single 106</span>
+                    <span class="field room">Single 107</span>
+                    <span class="field room">Single 108</span>
+                    <span class="field room">Single 109</span>
+                    <span class="field room">Single 110</span>
+                    <span class="field room">Double 111</span>
+                    <span class="field room">Double 112</span>
+                    <span class="field room">Double 113</span>
+                    <span class="field room">Double 114</span>
+                    <span class="field room">Double 115</span>
+                    <span class="field room">Suite <br/> 116</span>
+                    <span class="field room">Suite <br/> 117</span>
+                    <span class="field room">Suite <br/> 118</span>
+                </div>
+                <div class="reservatio-data">
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="../script.js"></script>
+
+</body>
+</html>
